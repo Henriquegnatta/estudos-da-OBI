@@ -1,0 +1,7 @@
+a = int(input())
+b = int(input())
+c = int(input())
+l1=abs((a-b))
+l2=abs((b-c))
+l3=abs((c-a))
+print(l1+l2+l3)
